@@ -23,6 +23,9 @@ Any other repository name works too; the page is then at `https://hanse-forever.
 
 ## Updating
 
+- After changing `style.css` or `assets/gallery.js`, raise the `?v=` number where both pages load
+  them. GitHub Pages lets browsers cache files for 10 minutes, so without it visitors get the new
+  page with the old script or styles.
 - Family mark: `assets/hanse.svg` (source). `hanse.png` (400 px, link previews), `favicon.png`
   (64 px) and `apple-touch-icon.png` (180 px, navy background) are rendered from it with `magick`.
 - Addon logos are copies: `Kogge/docs/logo.svg`, `<Addon>/Media/<Addon>.svg` (Herold: `Media/Herold.png`
