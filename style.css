@@ -119,6 +119,8 @@ section { padding: 5rem 0; }
 
 /* ---------- addon cards ---------- */
 
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+
 
 .addon {
   display: grid; grid-template-columns: 88px 1fr; gap: 1.25rem;
@@ -155,26 +157,21 @@ section { padding: 5rem 0; }
 .links { margin-left: auto; display: flex; gap: 1rem; }
 
 
-/* ---------- addon features with screenshots ---------- */
+/* ---------- screenshots ---------- */
 
-.features { display: grid; gap: 4.5rem; }
-.feature {
-  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: 1.5rem 3rem; align-items: center;
+.tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.tab {
+  display: inline-flex; align-items: center; gap: .55rem;
+  padding: .45rem 1rem .45rem .6rem; cursor: pointer;
+  background: var(--navy-800); color: var(--muted); font: 500 .98rem var(--sans);
+  border: 1px solid var(--line); border-radius: 999px;
+  transition: border-color .15s, color .15s;
 }
-.feature:nth-child(even) .gallery { order: -1; }
-.feature-text header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
-.feature-text header .logo { width: 72px; height: 72px; flex: none; }
-.feature-text header div { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; }
-.feature-text h3 { font-size: 1.7rem; }
-.feature-text p { margin: 0 0 .9rem; font-size: 1.05rem; }
-.feature-text ul { margin: 0 0 1.2rem; padding-left: 1.1rem; color: var(--muted); }
-.feature-text li { margin: .25rem 0; }
-.feature-text li::marker { color: var(--gold-soft); }
-.feature-text footer {
-  padding-top: .9rem; border-top: 1px solid var(--line);
-  display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; font-size: .9rem;
-}
+.tab:hover { color: var(--cream); }
+.tab[aria-selected="true"] { color: var(--cream); border-color: var(--gold); background: #262a35; }
+.tab:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.shot-panels { max-width: 900px; }
+.shot-panel[hidden] { display: none; }
 
 .gallery { min-width: 0; }
 .stage {
@@ -328,9 +325,7 @@ section { padding: 5rem 0; }
 /* ---------- small screens ---------- */
 
 @media (max-width: 900px) {
-  .libs, .feature { grid-template-columns: 1fr; }
-  .feature:nth-child(even) .gallery { order: 0; }
-  .features { gap: 3.5rem; }
+  .grid, .libs { grid-template-columns: 1fr; }
   .themes { grid-template-columns: repeat(2, 1fr); }
   .deps { position: static; }
 }

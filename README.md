@@ -30,7 +30,7 @@ Any other repository name works too; the page is then at `https://hanse-forever.
 - Screenshots: `assets/shots/<addon>-<view>.webp`, made from the originals in `~/Bilder/Bildschirmfotos`
   (the same files as the CurseForge galleries) with
   `magick X.png -strip -quality 88 -define webp:method=6 assets/shots/<name>.webp` – original size, no
-  upscaling. Each addon's gallery is a `.gallery` block in both pages: the first `.thumb` is the
+  upscaling. Each addon has a tab and a `.shot-panel` with a `.gallery` in the "In the game" section of both pages: the first `.thumb` is the
   stage image; each thumb needs `data-src`, `data-w`, `data-h` and `data-caption`.
   `assets/gallery.js` swaps the stage and opens the lightbox. `kai-bar.webp` is the 2556 px bar
   cut down to its left part, the clock and the right part.

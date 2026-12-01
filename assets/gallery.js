@@ -1,4 +1,4 @@
-// Screenshot galleries: thumbnails swap the stage, the stage opens a lightbox.
+// Screenshot section: tabs per addon, thumbnails swap the stage, the stage opens a lightbox.
 // Lightbox: arrow keys or buttons step through the addon's screenshots, Esc or a click outside closes.
 (function () {
   const de = document.documentElement.lang === "de";
@@ -57,6 +57,33 @@
       items = thumbs;
       show(Math.max(0, thumbs.findIndex((t) => t.classList.contains("is-active"))));
       box.showModal();
+    });
+  });
+
+  // Tabs: one panel per addon. Arrow keys move between tabs; links with data-show open a tab.
+  const tabs = [...document.querySelectorAll('.tabs [role="tab"]')];
+  function activate(tab, focus) {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => activate(t));
+    t.addEventListener("keydown", (e) => {
+      const step = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (step) { e.preventDefault(); activate(tabs[(i + step + tabs.length) % tabs.length], true); }
+      if (e.key === "Home") { e.preventDefault(); activate(tabs[0], true); }
+      if (e.key === "End") { e.preventDefault(); activate(tabs[tabs.length - 1], true); }
+    });
+  });
+  document.querySelectorAll("a[data-show]").forEach((a) => {
+    a.addEventListener("click", () => {
+      const tab = document.getElementById("tab-" + a.dataset.show);
+      if (tab) activate(tab);
     });
   });
 
