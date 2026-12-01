@@ -23,6 +23,5 @@ Any other repository name works too; the page is then at `https://hanse-forever.
 ## Updating
 
 - Logos are copies: `Kogge/docs/logo.svg`, `<Addon>/Media/<Addon>.svg` (Herold: `Media/Herold.png`
-  with the background made transparent), Stapel: `Media/Design/CardBack.svg`.
-- Once Stapel is released or Logbuch has a GitHub repository, add the CurseForge/Source links on its card.
+  with the background made transparent).
 - Links to CurseForge use `https://www.curseforge.com/projects/<project id>`, which redirects to the addon page.

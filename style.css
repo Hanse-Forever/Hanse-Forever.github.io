@@ -110,7 +110,6 @@ section { padding: 5rem 0; }
 .shields a { display: block; transition: transform .2s ease; }
 .shields a:hover { transform: translateY(-6px); }
 .shields img { width: 104px; height: 104px; display: block; }
-.shields img.card { width: 72px; height: auto; margin-inline: 16px; border-radius: 6px; }
 
 /* ---------- addon cards ---------- */
 
@@ -129,9 +128,7 @@ section { padding: 5rem 0; }
   background: linear-gradient(90deg, transparent, var(--gold-dim), transparent);
   border-radius: var(--radius) var(--radius) 0 0;
 }
-.addon.wide { grid-column: 1 / -1; }
 .addon .logo { width: 88px; height: 88px; }
-.addon .logo.card { height: auto; border-radius: 6px; }
 .addon-body { display: flex; flex-direction: column; min-width: 0; }
 .addon header { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem .7rem; margin-bottom: .5rem; }
 .addon p { margin: 0 0 .8rem; }
@@ -144,7 +141,6 @@ section { padding: 5rem 0; }
   color: var(--gold); border: 1px solid var(--gold-dim); border-radius: 999px;
   padding: .1rem .6rem;
 }
-.tag.soon { color: #e7a497; border-color: #6b3a33; }
 
 .addon footer {
   margin-top: auto; padding-top: .9rem; border-top: 1px solid var(--line);
@@ -153,7 +149,6 @@ section { padding: 5rem 0; }
 .req { color: var(--muted); }
 .links { margin-left: auto; display: flex; gap: 1rem; }
 
-.shot { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); margin: .3rem 0 1rem; background: #0d111c; }
 
 /* ---------- libraries ---------- */
 
@@ -251,10 +246,8 @@ section { padding: 5rem 0; }
   .top nav a:nth-child(n+3):not(:last-child) { display: none; }
   .addon { grid-template-columns: 1fr; }
   .addon .logo { width: 72px; height: 72px; }
-  .addon .logo.card { width: 56px; }
   .links { margin-left: 0; }
   .shields img { width: 72px; height: 72px; }
-  .shields img.card { width: 50px; margin-inline: 11px; }
   .themes { grid-template-columns: 1fr; }
 }
 
