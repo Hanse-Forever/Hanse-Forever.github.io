@@ -23,6 +23,8 @@ Any other repository name works too; the page is then at `https://hanse-forever.
 
 ## Updating
 
-- Logos are copies: `Kogge/docs/logo.svg`, `<Addon>/Media/<Addon>.svg` (Herold: `Media/Herold.png`
+- Family mark: `assets/hanse.svg` (source). `hanse.png` (400 px, link previews), `favicon.png`
+  (64 px) and `apple-touch-icon.png` (180 px, navy background) are rendered from it with `magick`.
+- Addon logos are copies: `Kogge/docs/logo.svg`, `<Addon>/Media/<Addon>.svg` (Herold: `Media/Herold.png`
   with the background made transparent).
 - Links to CurseForge use `https://www.curseforge.com/projects/<project id>`, which redirects to the addon page.

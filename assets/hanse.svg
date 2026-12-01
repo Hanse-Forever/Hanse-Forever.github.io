@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Hanse</title>
+  <!-- Family mark for all Hanse addons. A flat cog under a sail in the Hanseatic colours
+       (white over red), red pennant, gold waves. Rounded square with a thin gold rim, so it sits
+       apart from the addon shields and the round library seals. -->
+  <defs>
+    <clipPath id="sail">
+      <path d="M128 96 Q200 82 272 96 Q284 166 270 238 Q200 250 130 238 Q116 166 128 96 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- ground and rim -->
+  <rect x="0" y="0" width="400" height="400" rx="72" fill="#13233a"/>
+  <rect x="14" y="14" width="372" height="372" rx="60" fill="none" stroke="#d9b44a" stroke-width="5" opacity=".9"/>
+
+  <g transform="translate(200 200) scale(.84) translate(-200 -205)">
+  <!-- mast and pennant -->
+  <rect x="196" y="56" width="8" height="200" rx="4" fill="#f3ebdd"/>
+  <path d="M204 60 L262 70 L244 76 L262 82 L204 90 Z" fill="#b8322f"/>
+
+  <!-- sail: white over red -->
+  <g clip-path="url(#sail)">
+    <rect x="110" y="80" width="180" height="180" fill="#f3ebdd"/>
+    <rect x="110" y="170" width="180" height="90" fill="#b8322f"/>
+  </g>
+
+  <!-- hull with stern castle -->
+  <path d="M266 252 V212 H276 V222 H285 V212 H295 V222 H304 V212 H314 V252 Z" fill="#f3ebdd"/>
+  <path d="M82 250 H318 Q316 292 278 308 H128 Q94 294 82 250 Z" fill="#f3ebdd"/>
+  <path d="M104 272 H296" stroke="#13233a" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- waves -->
+  <g fill="none" stroke-width="8" stroke-linecap="round">
+    <path d="M70 332 q22.5 -12 45 0 t45 0 t45 0 t45 0 t45 0 t45 0" stroke="#d9b44a"/>
+    <path d="M92 354 q22.5 -12 45 0 t45 0 t45 0 t45 0 t45 0" stroke="#8f7a45"/>
+  </g>
+  </g>
+</svg>
