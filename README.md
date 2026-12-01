@@ -1,6 +1,7 @@
 # Hanse – website
 
-Static page for the Hanse addons (no build step): `index.html`, `style.css`, `assets/`.
+Static page for the Hanse addons (no build step): `index.html` (English), `de/index.html` (German),
+`style.css`, `assets/`. Both pages have the same sections; change them together.
 
 ## Preview
 
