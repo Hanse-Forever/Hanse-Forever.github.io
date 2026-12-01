@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Kogge</title>
+  <defs>
+    <clipPath id="badge"><circle cx="256" cy="256" r="236"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d4766"/>
+      <stop offset="1" stop-color="#102a40"/>
+    </linearGradient>
+    <linearGradient id="sail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e2d3ab"/>
+      <stop offset="0.5" stop-color="#f6ecd2"/>
+      <stop offset="1" stop-color="#dccb9f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- badge -->
+  <circle cx="256" cy="256" r="246" fill="#c9a24a"/>
+  <circle cx="256" cy="256" r="236" fill="url(#sky)"/>
+
+  <g clip-path="url(#badge)">
+    <!-- sea behind the hull -->
+    <path d="M0 340 Q64 322 128 340 T256 340 T384 340 T512 340 V512 H0 Z" fill="#0c2234"/>
+
+    <!-- mast, yard, pennant -->
+    <rect x="249" y="96" width="14" height="214" rx="3" fill="#4e3216"/>
+    <path d="M263 98 L314 110 L263 122 Z" fill="#c9a24a"/>
+    <rect x="152" y="128" width="208" height="12" rx="6" fill="#5b3a1a"/>
+
+    <!-- square sail -->
+    <path d="M164 140 H348 Q362 214 346 290 H166 Q150 214 164 140 Z" fill="url(#sail)" stroke="#b08c3c" stroke-width="4"/>
+
+    <!-- sync emblem on the sail -->
+    <g fill="none" stroke="#163a56" stroke-width="13" stroke-linecap="round">
+      <path d="M212 204 A46 46 0 0 1 292 190"/>
+      <path d="M300 228 A46 46 0 0 1 220 242"/>
+    </g>
+    <g fill="#163a56">
+      <path d="M280 176 L314 182 L294 210 Z"/>
+      <path d="M232 256 L198 250 L218 222 Z"/>
+    </g>
+
+    <!-- stern castle -->
+    <path d="M334 254 H398 V300 H334 Z" fill="#6e461f"/>
+    <path d="M334 246 h10 v8 h-10 Z M354 246 h10 v8 h-10 Z M374 246 h10 v8 h-10 Z M392 246 h6 v8 h-6 Z" fill="#6e461f"/>
+    <rect x="346" y="266" width="12" height="14" rx="2" fill="#2b1a0b"/>
+    <rect x="372" y="266" width="12" height="14" rx="2" fill="#2b1a0b"/>
+
+    <!-- hull -->
+    <path d="M96 286 Q124 300 160 302 H356 Q392 300 416 276 L404 330 Q390 368 344 374 H170 Q124 368 110 332 Z" fill="#8a5a2b"/>
+    <path d="M104 312 Q130 324 164 326 H352 Q388 324 410 304" fill="none" stroke="#a8743c" stroke-width="5"/>
+    <path d="M112 338 Q136 348 168 350 H348 Q382 348 402 330" fill="none" stroke="#6b4320" stroke-width="5"/>
+    <path d="M96 286 Q124 300 160 302 H356 Q392 300 416 276" fill="none" stroke="#c9a24a" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- waves in front -->
+    <path d="M0 372 Q48 354 96 372 T192 372 T288 372 T384 372 T480 372 T576 372 V512 H0 Z" fill="#13324a"/>
+    <path d="M24 404 Q64 390 104 404 T184 404 M300 410 Q340 396 380 410 T460 410" fill="none" stroke="#2f6488" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <circle cx="256" cy="256" r="236" fill="none" stroke="#8a6d2c" stroke-width="3"/>
+</svg>

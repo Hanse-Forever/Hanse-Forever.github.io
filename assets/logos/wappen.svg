@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Wappen</title>
+  <!-- Hanse style: shield with a gold rim. A quartered coat of arms, one field per Wappen theme:
+       Pewter (warm graphite, top left), Obsidian (near-black, top right), Harbour (harbour blue,
+       bottom left), Parchment (leather brown, bottom right), split by a gold cross. No letters. -->
+  <defs>
+    <clipPath id="inner">
+      <path d="M200 66 L318 103 L318 205 C318 275 268 316 200 338 C132 316 82 275 82 205 L82 103 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M200 48 L334 90 L334 206 C334 290 274 334 200 358 C126 334 66 290 66 206 L66 90 Z" fill="#1e2230"/>
+  <g clip-path="url(#inner)">
+    <rect x="60" y="50" width="140" height="150" fill="#3a3530"/>
+    <rect x="200" y="50" width="140" height="150" fill="#0f1216"/>
+    <rect x="60" y="200" width="140" height="160" fill="#1f3b55"/>
+    <rect x="200" y="200" width="140" height="160" fill="#7a4a2a"/>
+  </g>
+  <path d="M200 66 V338 M82 200 H318" stroke="#d9b44a" stroke-width="8"/>
+  <path d="M200 48 L334 90 L334 206 C334 290 274 334 200 358 C126 334 66 290 66 206 L66 90 Z"
+        fill="none" stroke="#d9b44a" stroke-width="14" stroke-linejoin="round"/>
+</svg>

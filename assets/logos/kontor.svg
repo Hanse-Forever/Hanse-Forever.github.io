@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Kontor</title>
+  <!-- Hanse style: navy shield with a gold rim (like Herold, Wappen and Kai). Motif: a Hanseatic
+       merchant house (Kontor) with a stepped gable, lit windows and a hammer in the round
+       gable window for the crafting orders. Flat shapes only. -->
+  <defs>
+    <clipPath id="inner">
+      <path d="M200 66 L318 103 L318 205 C318 275 268 316 200 338 C132 316 82 275 82 205 L82 103 Z"/>
+    </clipPath>
+  </defs>
+  <!-- shield -->
+  <path d="M200 48 L334 90 L334 206 C334 290 274 334 200 358 C126 334 66 290 66 206 L66 90 Z"
+        fill="#1e2230" stroke="#d9b44a" stroke-width="14" stroke-linejoin="round"/>
+  <g clip-path="url(#inner)">
+    <!-- cobbled street -->
+    <rect x="60" y="286" width="280" height="80" fill="#4a5163"/>
+    <rect x="60" y="282" width="280" height="8" fill="#5d6578"/>
+    <path d="M60 304 H340 M100 290 V304 M150 290 V304 M250 290 V304 M300 290 V304 M125 304 V320 M275 304 V320"
+          stroke="#363c4b" stroke-width="3"/>
+  </g>
+  <!-- inner rim line -->
+  <path d="M200 66 L318 103 L318 205 C318 275 268 316 200 338 C132 316 82 275 82 205 L82 103 Z"
+        fill="none" stroke="#645939" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- the house: brick facade with a stepped gable -->
+  <path d="M128 286 V190 H143 V170 H158 V150 H173 V130 H188 V110 H212 V130 H227 V150 H242 V170 H257 V190 H272 V286 Z"
+        fill="#a8483a" stroke="#d9b44a" stroke-width="6" stroke-linejoin="round"/>
+  <!-- floor bands -->
+  <path d="M134 232 H266" stroke="#7e3329" stroke-width="5"/>
+  <!-- round gable window with a hammer -->
+  <circle cx="200" cy="154" r="20" fill="#1e2230" stroke="#d9b44a" stroke-width="5"/>
+  <g transform="rotate(-35 200 154)">
+    <rect x="197" y="146" width="6" height="22" rx="2" fill="#efe2c4"/>
+    <rect x="186" y="140" width="28" height="10" rx="2" fill="#d9b44a"/>
+  </g>
+  <!-- upper windows (lit) -->
+  <g fill="#f0c96a" stroke="#6b2b23" stroke-width="3">
+    <rect x="146" y="196" width="22" height="28" rx="2"/>
+    <rect x="189" y="196" width="22" height="28" rx="2"/>
+    <rect x="232" y="196" width="22" height="28" rx="2"/>
+    <rect x="146" y="244" width="22" height="26" rx="2"/>
+    <rect x="232" y="244" width="22" height="26" rx="2"/>
+  </g>
+  <!-- arched door -->
+  <path d="M186 286 V258 A14 14 0 0 1 214 258 V286 Z" fill="#3b2a1e" stroke="#d9b44a" stroke-width="4"/>
+  <circle cx="208" cy="272" r="2.5" fill="#d9b44a"/>
+</svg>
