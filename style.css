@@ -260,8 +260,8 @@ section { padding: 5rem 0; }
 
 /* ---------- themes ---------- */
 
-.themes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
-.theme { margin: 0; }
+.themes { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+.theme { margin: 0; display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; } /* mocks and captions share rows: they line up */
 .theme figcaption { margin-top: .7rem; color: var(--muted); font-size: .9rem; }
 .theme figcaption strong { color: var(--cream); font-family: var(--serif); font-size: 1.1rem; display: block; }
 
@@ -270,6 +270,7 @@ section { padding: 5rem 0; }
 .mock {
   background: var(--bg); border: 1px solid var(--bd); border-radius: var(--r);
   padding: 0 0 12px; overflow: hidden;
+  display: flex; flex-direction: column; /* the button sits at the bottom of the taller mocks' height */
   box-shadow: 0 10px 30px rgb(0 0 0 / .35);
 }
 .mock-bar {
@@ -290,14 +291,15 @@ section { padding: 5rem 0; }
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .mock-row {
-  height: 22px; margin: 0 12px 6px; background: var(--sf); position: relative;
+  flex: none; height: 22px; margin: 0 12px 6px; background: var(--sf); position: relative;
   border-radius: max(0px, calc(var(--r) - 2px));
 }
 .mock-row::after { content: ""; position: absolute; left: 10px; top: 8px; width: 45%; height: 6px; border-radius: 3px; background: var(--mu); opacity: .55; }
 .mock-row.sel { box-shadow: inset 3px 0 0 var(--ac); background: color-mix(in srgb, var(--ac) 18%, var(--sf)); }
+.mock-row:nth-last-child(2) { margin-bottom: 18px; } /* the gap above the button in the tallest mock */
 .mock-row.sel::after { background: var(--tx); opacity: .8; }
 .mock-btn {
-  margin: 12px 12px 0 auto; width: max-content;
+  margin: auto 12px 0 auto; width: max-content;
   background: var(--ac); color: var(--at); font-size: .75rem; font-weight: 600;
   padding: 4px 12px; border-radius: max(0px, calc(var(--r) - 2px));
 }
